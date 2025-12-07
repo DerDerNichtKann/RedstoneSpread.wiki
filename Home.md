@@ -55,11 +55,3 @@ Creates a dense cluster of Obsidian (100 blocks) that looks like it is spreading
 **3. Single Long Path (Gold Block):**
 Creates a long snake of gold blocks (200 blocks long) that climbs up and down terrain without branching.
 /spread GOLD_BLOCK 200 false false 0.0
-Here is the complete Markdown text for your GitHub Wiki. You can simply copy the block below and paste it directly into your `Home.md` or `README.md` on GitHub.
-
-```markdown
-# RedstoneSpread Plugin Wiki
-
-**RedstoneSpread** is a lightweight builder's utility plugin for Spigot/Paper servers (1.21+). It allows players to generate organic, branching patterns of blocks. It is perfect for creating natural redstone lines, blood veins, creeping vines, corruption, or ore veins that adapt to the terrain.
-
----
