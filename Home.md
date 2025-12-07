@@ -1,6 +1,6 @@
 # RedstoneSpread Plugin Wiki
 
-**RedstoneSpread** is a lightweight builder's utility plugin for Spigot/Paper servers (1.21+). It allows players to generate organic, branching patterns of blocks. It is perfect for creating natural redstone lines, blood veins, creeping vines, corruption, or ore veins that adapt to the terrain.
+**RedstoneSpread** is a lightweight builder's utility plugin for Bukkit servers (1.16+). It allows players to generate organic, branching patterns of blocks. It is perfect for creating natural redstone lines, blood veins, creeping vines, corruption, or ore veins that adapt to the terrain.
 
 ---
 
