@@ -49,14 +49,17 @@ The `[SplitChance]` argument is the most important setting for determining how t
 **1. Standard Redstone Line:**
 
 Places 64 redstone dust, allowing them to connect, and removing "dot" glitches.
+
 /spread REDSTONE 64 true true 0.1
 
 **2. Creeping Corruption (Obsidian):**
 
 Creates a dense cluster of Obsidian (100 blocks) that looks like it is spreading out from the center.
+
 /spread OBSIDIAN 100 true false 0.8 true
 
 **3. Single Long Path (Gold Block):**
 
 Creates a long snake of gold blocks (200 blocks long) that climbs up and down terrain without branching.
+
 /spread GOLD_BLOCK 200 false false 0.0
